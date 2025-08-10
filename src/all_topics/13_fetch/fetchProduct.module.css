@@ -1,0 +1,14 @@
+#mainConatiner{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+}
+.container{
+    height: 500px;
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 15px;
+    box-shadow: 0 0 5px black;
+}
