@@ -21,6 +21,8 @@ import Flags from "./all_topics/14_customHook/Flags"
 import { Link, Route, Routes } from "react-router"
 import Home from "./all_topics/20_routes/Home"
 import About from "./all_topics/20_routes/About"
+import MemoExample from "./all_topics/17_memo/MemoExample"
+import ParentA1 from "./all_topics/18_Hoc/ParentA1"
 
 
 const App=()=>{
@@ -47,12 +49,14 @@ const App=()=>{
         {/* <FetchProduct/> */}
         {/* <FetchTask1/> */}
         {/* <Flags/> */}
-        <Link to="/">Home Page</Link><br />
+        {/* <Link to="/">Home Page</Link><br />
         <Link to="/About">About Page</Link>
         <Routes>
             <Route path="/" element={<Home/>}/>
             <Route path="/About" element={<About/>}/>
-        </Routes>
+        </Routes> */}
+        {/* <MemoExample/> */}
+        <ParentA1/>
         </>
     )
 }
