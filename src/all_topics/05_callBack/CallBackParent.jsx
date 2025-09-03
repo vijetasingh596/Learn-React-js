@@ -1,14 +1,18 @@
+import { useState } from "react";
 import CallBackChild from "./CallBackChild";
 
 const CallBackParent=()=>{
+    let [data,setData]=useState("")
     function getData(data){
-        return "recieve data from child "+data
+        setData("recieve data from child "+data)
     }
-    return(
-        <div>
-            <h1>this is callback parent</h1>
-            <CallBackChild getData={getData}/>
-        </div>
-    )
+   return(
+    <div>
+        <h1>hello callback</h1>
+        <h1>{data}</h1>
+        <CallBackChild getData={getData}/>
+
+    </div>
+   )
 }
 export default CallBackParent;

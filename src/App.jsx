@@ -12,17 +12,17 @@ import ChildrenProps from "./all_topics/09_childrenProps/ChildrenProps"
 import Card from "./all_topics/08_reactCss/Card"
 import TodoWrapper from "./task1/TodoWrapper"
 import ControllForms2 from "./all_topics/10_controllForm/ControllForms2"
-import UnControllForm from "./all_topics/11_uncontrollForm/UnControllForm"
+// import UnControllForm from "./all_topics/11_uncontrollForm/UnControllForm"
 import FetchApi from "./all_topics/13_fetch/FetchApi"
 import FetchApi2 from "./all_topics/13_fetch/FetchApi2"
 import FetchProduct from "./all_topics/13_fetch/FetchProduct"
 import FetchTask1 from "./all_topics/13_fetch/FetchTask1"
 import Flags from "./all_topics/14_customHook/Flags"
-import { Link, Route, Routes } from "react-router"
-import Home from "./all_topics/20_routes/Home"
-import About from "./all_topics/20_routes/About"
 import MemoExample from "./all_topics/17_memo/MemoExample"
 import ParentA1 from "./all_topics/18_Hoc/ParentA1"
+import Routing1 from "./all_topics/20_routes/Routing1"
+import UpliftingParent from "./all_topics/06_uplifting/UpliftingParent"
+
 
 
 const App=()=>{
@@ -47,16 +47,12 @@ const App=()=>{
         {/* <FetchApi/> */}
         {/* <FetchApi2/> */}
         {/* <FetchProduct/> */}
-        {/* <FetchTask1/> */}
-        {/* <Flags/> */}
-        {/* <Link to="/">Home Page</Link><br />
-        <Link to="/About">About Page</Link>
-        <Routes>
-            <Route path="/" element={<Home/>}/>
-            <Route path="/About" element={<About/>}/>
-        </Routes> */}
+        {/* <FetchTask1/> */}        
+             {/* <Flags/> */}
         {/* <MemoExample/> */}
-        <ParentA1/>
+        {/* <ParentA1/> */}
+        {/* <Routing1/> */}
+        <UpliftingParent/>
         </>
     )
 }
